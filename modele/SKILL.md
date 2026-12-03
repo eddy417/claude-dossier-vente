@@ -143,3 +143,5 @@ Pour chaque pièce, le sous-dossier où elle va est entre crochets.
 
 
 Si {{PRENOM}} demande un changement (« ajoute une pièce », « change le nom des fichiers », « passe les relances en envoi direct »), modifie ce skill. Si le jour ou l'heure du point changent, modifie aussi la tâche planifiée.
+
+Pour enregistrer le changement : mets à jour ce skill directement si ton outil le permet (bouton « Enregistrer » ou « Mettre à jour le skill »). Sinon, donne à {{PRENOM}} la nouvelle version (archive `.zip`) à importer, et rappelle-lui le plus simple pour la prochaine fois : **Personnaliser → Skills → ⋯ → Modifier avec Claude**.

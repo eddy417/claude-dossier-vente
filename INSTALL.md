@@ -73,7 +73,7 @@ Montre-lui le lien du dossier et la fiche « Suivi du dossier ». S'il a des doc
 
 Préviens-le : Google Drive permet à Claude de renommer et ranger les documents que Claude a lui-même ajoutés. Pour un document que lui a déposé directement dans Drive, Claude peut être refusé ; il range alors une copie bien nommée et lui dit quel original supprimer. Le plus simple est donc de **déposer les documents dans la conversation avec Claude**.
 
-Demande-lui ce qu'il veut changer. Corrige le skill si besoin, refais l'archive et donne-lui la nouvelle version à importer (elle remplace l'ancienne).
+Demande-lui ce qu'il veut changer. Corrige le skill si besoin : enregistre la mise à jour directement si ton outil le permet (bouton « Enregistrer » ou « Mettre à jour le skill ») ; sinon refais l'archive et donne-lui la nouvelle version à importer (elle remplace l'ancienne). Demande-lui ensuite de vérifier dans **Personnaliser → Skills** que la nouvelle version est bien là.
 
 ## Étape 5 : créer la tâche planifiée
 
@@ -93,7 +93,8 @@ Termine par un message court, avec les phrases à retenir :
 - déposer des documents et écrire « range ces documents pour le [adresse] » ;
 - « où en est le dossier du [adresse] ? » ;
 - « le [adresse] est vendu » : le dossier sort du point de la semaine ;
-- chaque [jour] à [heure] : le point de la semaine par mail, avec les relances [en brouillon / envoyées].
+- chaque [jour] à [heure] : le point de la semaine par mail, avec les relances [en brouillon / envoyées] ;
+- pour modifier (ajouter une pièce, changer le nom des fichiers) : **Personnaliser → Skills**, menu **⋯** à côté de « dossier-vente », puis **Modifier avec Claude**, et dire ce qu'il faut changer (« ajoute une pièce », « passe les relances en envoi direct »). On peut aussi le demander dans une conversation : Claude propose la mise à jour avec un bouton à cliquer.
 
 ## Règles
 

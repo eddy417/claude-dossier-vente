@@ -47,6 +47,7 @@ Installe le Dossier de vente depuis https://github.com/eddy417/claude-dossier-ve
 - **Déposez vos documents dans la conversation avec Claude** : c'est le plus simple. Google Drive ne laisse pas toujours Claude renommer un fichier que vous avez déposé vous-même dans Drive ; Claude range alors une copie bien nommée et vous dit quel original supprimer.
 - **Claude ne supprime rien et ne partage rien** : c'est vous qui partagez le dossier « À partager aux acheteurs ».
 - **Votre ordinateur peut rester éteint** pour le point du vendredi : la tâche tourne sur les serveurs de Claude.
+- **Pour modifier** : dans l'app Claude, **Personnaliser → Skills**, menu **⋯** à côté de « dossier-vente », puis **Modifier avec Claude**. Dites ce qu'il faut changer (« ajoute une pièce », « passe les relances en envoi direct ») : c'est enregistré tout de suite. Vous pouvez aussi le demander dans une conversation ; Claude propose la mise à jour avec un bouton à cliquer.
 - **Pour l'arrêter** : **Cowork → Planifiés**, puis mettez la tâche en pause ou supprimez-la.
 
 ---
