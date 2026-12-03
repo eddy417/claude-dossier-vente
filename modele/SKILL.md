@@ -1,6 +1,6 @@
 ---
 name: dossier-vente
-description: Dossiers de vente de {{PRENOM}} dans Google Drive : crée le dossier d'un bien, range les documents, suit les pièces manquantes, relance le vendeur. Pour « nouveau dossier », « range ces documents ».
+description: Dossiers de vente de {{PRENOM}} dans Google Drive : création, rangement des documents, pièces manquantes, relance vendeur. Pour « nouveau dossier pour… ».
 ---
 
 # Dossiers de vente de {{PRENOM}}
