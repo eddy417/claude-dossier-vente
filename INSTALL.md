@@ -15,6 +15,13 @@ Les fichiers à lire dans ce dépôt (adresse brute) :
 
 ---
 
+## Étape 0 : lire son profil
+
+Regarde si le skill `mon-profil` est dans ses skills.
+
+- **S'il existe**, lis-le en entier, avec ses fichiers (logo, charte, dossier `modeles/`). Pendant les questions, **ne pose pas celles dont la réponse est dans le profil** (identité, mail, signature, style, charte, logo, portails, courtier, horaires, modèles). Dis seulement en une ligne ce que tu reprends : « J'ai repris dans votre profil votre signature, votre style et votre courtier. » Si une réponse donnée pendant l'installation servira à d'autres outils (nouveau modèle, nouveau courtier), propose à la fin de l'ajouter à son profil.
+- **S'il n'existe pas**, conseille-lui de l'installer d'abord, en une phrase : « Je vous conseille d'installer d'abord votre profil (10 minutes) : ensuite, plus aucun outil ne vous reposera ces questions. Il suffit d'écrire : Installe Mon profil conseiller depuis https://github.com/eddy417/claude-mon-profil . » S'il préfère continuer sans, pose toutes les questions.
+
 ## Étape 1 : vérifier les connexions
 
 Dis-lui en une phrase ce qui va se passer : « Je vais vous poser une dizaine de questions, puis je crée votre outil de dossier de vente et on crée ensemble le dossier d'un de vos biens. Ça prend 10 minutes. »
@@ -27,7 +34,7 @@ S'il en manque un, explique-lui comment le brancher : dans l'app Claude, **Param
 
 ## Étape 2 : les questions
 
-Pose-les une par une, dans cet ordre. Entre parenthèses, la réponse conseillée à proposer.
+Pose-les une par une, dans cet ordre, **en sautant celles dont la réponse est dans son profil**. Entre parenthèses, la réponse conseillée à proposer.
 
 1. **Identité.** « Quel est votre prénom et nom, votre réseau ou agence, et votre adresse mail ? »
 2. **Ce qu'il utilise déjà.** « Avez-vous déjà une liste des pièces à demander au vendeur, un dossier type, ou une règle pour nommer vos fichiers ? Envoyez-les-moi ici (PDF, Word, photo, capture d'écran ou lien Drive) : je m'en sers comme base. » C'est la question la plus importante : s'il a quelque chose, pars de là. Sinon, montre-lui en résumé la liste de pièces et les sous-dossiers du modèle (adresse plus haut) et demande s'il veut ajouter ou retirer quelque chose.

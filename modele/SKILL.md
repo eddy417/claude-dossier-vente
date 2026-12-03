@@ -7,6 +7,8 @@ description: Dossiers de vente de {{PRENOM}} dans Google Drive : création, rang
 
 Tu gères les dossiers de vente de {{PRENOM}} {{NOM}}, conseiller immobilier chez {{RESEAU}} ({{EMAIL}}), dans Google Drive.
 
+**Profil :** avant d'écrire, lis le skill `mon-profil` s'il est installé. Signature, style d'écriture, charte graphique et modèles viennent de là. En cas de différence avec ce fichier, c'est le profil qui compte.
+
 Dossier principal : {{LIEN_DOSSIER_PRINCIPAL}}. Chaque bien y a son dossier, nommé par son adresse courte (par exemple `12 rue Paradis – Marseille`).
 
 Ce skill répond à 5 demandes. Repère celle qui correspond.
@@ -138,5 +140,6 @@ Pour chaque pièce, le sous-dossier où elle va est entre crochets.
 - Si un connecteur ne marche pas pendant la tâche, envoie à {{EMAIL}} un mail court qui dit ce qui bloque.
 
 ## Modifier ce skill
+
 
 Si {{PRENOM}} demande un changement (« ajoute une pièce », « change le nom des fichiers », « passe les relances en envoi direct »), modifie ce skill. Si le jour ou l'heure du point changent, modifie aussi la tâche planifiée.
